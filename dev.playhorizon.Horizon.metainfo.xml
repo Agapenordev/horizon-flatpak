@@ -17,6 +17,7 @@
     <binary>horizon-launcher</binary>
   </provides>
   <releases>
+    <release version="0.2.125" date="2026-12-24"/>
     <release version="0.2.122" date="2026-12-24"/>
     <release version="0.2.117" date="2026-12-23"/>
     <release version="0.2.116" date="2026-12-23"/>
