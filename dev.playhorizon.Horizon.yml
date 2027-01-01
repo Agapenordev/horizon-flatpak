@@ -25,8 +25,8 @@ modules:
       - install -Dm644 THIRD_PARTY_NOTICES.md /app/share/licenses/horizon/THIRD_PARTY_NOTICES.md
     sources:
       - type: archive
-        url: https://github.com/horizon-rust/horizon/releases/download/launcher%400.2.173/horizon-launcher-linux-x86_64.tar.gz
-        sha256: 3c0a6412067539d5f230fe7c234ba3f862bc63b97e0f29bfda890591d55f1ca8
+        url: https://github.com/horizon-rust/horizon/releases/download/launcher%400.2.179/horizon-launcher-linux-x86_64.tar.gz
+        sha256: 6dcf401d51adc89faac26772cdb9431ab04989f637a7d842f3320f75ab2570a8
         strip-components: 0
         only-arches: [x86_64]
       - type: file
